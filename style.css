@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    background-color: #F9f3ee;
+    align-items: center;
+}
+
+.logo img {
+    width: 20%;
+    height: 77%;
+}
+
+.list {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.auth {
+    display: grid;
+    align-items: end;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.singup {
+    background-color: black;
+    color: white;
+    /* padding-top: 2.1rem; */
+    /* height: 1.2rem; */
+    /* width: 5rem; */
+}
+
+ul li {
+    list-style: none;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    background-color: #F9f3ee;
+    justify-content: center;
+    padding-top: 2rem;
+    padding-right: 2rem;
+    padding-left: 2rem;
+}
+
+.text-contect {}
+
+h3 {
+    font-size: 4rem;
+}
+
+h1 {
+    font-size: 5rem;
+}
+
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin: 0.5rem;
+}
+
+.card {
+    background: #C1bab8;
+    margin: 0.5rem;
+    padding-bottom: 0.5rem;
+    display: grid;
+    justify-items: center;
+    gap: 0.5rem;
+    border-top-left-radius: 46%;
+    border-top-right-radius: 46%;
+    border-bottom-left-radius: 5%;
+    border-bottom-right-radius: 5%;
+}
+
+.card img {
+    width: 83%;
+    height: 76%;
+
+}
+
+.price {
+    background-color: #F9f3ee;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    padding-bottom: 0.5rem;
+    padding-top: 0.5rem;
+    border-top-left-radius: 46%;
+    border-top-right-radius: 46%;
+    border-bottom-left-radius: 5%;
+    border-bottom-right-radius: 5%;
+}
+
+.visual {
+    position: relative;
+}
+
+.stone {
+    top: 4rem;
+    left: 1rem;
+    position: absolute;
+}
+
+.stone img {
+    width: 40%;
+}
+
+.hand {
+    position: absolute;
+    left: 3rem;
+
+}
+
+.hand img {
+    width: 90%;
+}
+
+.barcode {
+    top: 30rem;
+    position: absolute;
+    text-align: center;
+}
+
+.barcode img {
+    width: 50%;
+}
+
+.footer {
+    background-color: #F9f3ee;
+    padding: 2.5rem;
+}
+
+.footer-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+}
+
+.f-item img {
+    width: 10%;
+}
